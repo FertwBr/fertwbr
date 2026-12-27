@@ -14,6 +14,22 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Sync App Versions & Status from Changelogs
+        run: node scripts/update-versions.mjs
+
+      - name: Commit README Version Updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore(readme): sync app versions and release status"
+          git push
+
       - name: Generate Light Theme Summary Cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -28,4 +44,4 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          THEME: tokyo_night
+          THEME: github_dark
