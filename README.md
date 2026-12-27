@@ -85,20 +85,20 @@ I own the full lifecycle of production products — from real-time sensor fusion
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyo_night/0-profile-details.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
-    <img alt="Fernando Vaz GitHub Profile Summary" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+    <img alt="Fernando Vaz GitHub Profile Summary" src="./profile-summary-card-output/tokyo_night/0-profile-details.svg" width="100%" />
   </picture>
   <br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/3-stats.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyo_night/3-stats.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
-    <img alt="GitHub Stats" src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+    <img alt="GitHub Stats" src="./profile-summary-card-output/tokyo_night/3-stats.svg" width="49%" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/tokyo_night/2-most-commit-language.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
-    <img alt="Top Languages by Commits" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+    <img alt="Top Languages by Commits" src="./profile-summary-card-output/tokyo_night/2-most-commit-language.svg" width="49%" />
   </picture>
 </div>
 
