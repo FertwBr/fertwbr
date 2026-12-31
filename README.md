@@ -21,7 +21,7 @@ I own the full lifecycle of production products — from real-time sensor fusion
         <img src="https://raw.githubusercontent.com/FertwBr/PixelAssets/main/Compass/banner_pixel_compass.png" alt="Pixel Compass Banner" width="100%" />
       </a>
       <h4><a href="https://play.google.com/store/apps/details?id=io.github.fertwbr.pixelcompass">Pixel Compass</a></h4>
-      <p><sub><strong><!-- AUTO:COMPASS -->Launched (v2.1.0)<!-- /AUTO:COMPASS --> · Android &amp; Wear OS</strong></sub></p>
+      <p><sub><strong><!-- AUTO:COMPASS -->Launched (v2.1.1)<!-- /AUTO:COMPASS --> · Android &amp; Wear OS</strong></sub></p>
       <p>Navigation and environmental utility featuring True North sensor fusion, barometric &amp; GPS altitude auto-healing, celestial trackers, Glance widgets, AGSL Level tool, and smart weather alerts.</p>
       <p><code>Kotlin</code> <code>Compose</code> <code>Wear OS</code> <code>Glance</code> <code>AGSL</code> <code>Hilt</code> <code>Play Billing</code></p>
     </td>
